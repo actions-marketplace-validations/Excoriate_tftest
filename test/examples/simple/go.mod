@@ -22,7 +22,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.20 // indirect
 	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.84.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/eks v1.108.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/iam v1.72.3 // indirect
